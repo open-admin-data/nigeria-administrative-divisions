@@ -43,5 +43,9 @@
     "lon": "7.719"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kudan-ng019016/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

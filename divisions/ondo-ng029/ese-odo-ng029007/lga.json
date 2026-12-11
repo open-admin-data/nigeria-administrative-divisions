@@ -43,5 +43,9 @@
     "lon": "4.991"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ese-odo-ng029007/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

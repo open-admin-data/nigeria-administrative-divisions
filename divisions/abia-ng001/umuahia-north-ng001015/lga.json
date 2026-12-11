@@ -43,5 +43,9 @@
     "lon": "7.477"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/umuahia-north-ng001015/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

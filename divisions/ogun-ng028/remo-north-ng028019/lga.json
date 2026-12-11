@@ -43,5 +43,9 @@
     "lon": "3.718"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/remo-north-ng028019/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

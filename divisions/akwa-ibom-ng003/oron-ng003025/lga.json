@@ -43,5 +43,9 @@
     "lon": "8.226"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/oron-ng003025/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

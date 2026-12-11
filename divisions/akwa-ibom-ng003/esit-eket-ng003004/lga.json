@@ -43,5 +43,9 @@
     "lon": "8.075"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/esit-eket-ng003004/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

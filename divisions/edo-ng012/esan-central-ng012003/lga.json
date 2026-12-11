@@ -43,5 +43,9 @@
     "lon": "6.208"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/esan-central-ng012003/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

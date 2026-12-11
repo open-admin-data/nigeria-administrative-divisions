@@ -43,5 +43,9 @@
     "lon": "9.944"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/jamaare-ng005011/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

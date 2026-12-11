@@ -43,5 +43,9 @@
     "lon": "8.089"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ibeno-ng003008/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "4.931"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/efon-ng013003/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

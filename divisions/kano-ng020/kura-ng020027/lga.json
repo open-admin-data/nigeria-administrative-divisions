@@ -43,5 +43,9 @@
     "lon": "8.478"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kura-ng020027/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

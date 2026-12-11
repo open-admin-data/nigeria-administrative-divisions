@@ -43,5 +43,9 @@
     "lon": "7.998"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/uyo-ng003031/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

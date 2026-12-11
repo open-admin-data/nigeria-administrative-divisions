@@ -43,5 +43,9 @@
     "lon": "9.678"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/miga-ng018022/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

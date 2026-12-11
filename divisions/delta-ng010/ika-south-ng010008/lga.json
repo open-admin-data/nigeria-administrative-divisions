@@ -43,5 +43,9 @@
     "lon": "6.134"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ika-south-ng010008/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

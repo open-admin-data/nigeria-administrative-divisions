@@ -43,5 +43,9 @@
     "lon": "8.236"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/mbo-ng003017/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

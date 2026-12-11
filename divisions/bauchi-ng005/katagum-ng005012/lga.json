@@ -43,5 +43,9 @@
     "lon": "10.345"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/katagum-ng005012/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

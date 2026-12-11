@@ -43,5 +43,9 @@
     "lon": "6.321"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ika-north-east-ng010007/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

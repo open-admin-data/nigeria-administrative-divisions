@@ -43,5 +43,9 @@
     "lon": "7.832"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ohafia-ng001010/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

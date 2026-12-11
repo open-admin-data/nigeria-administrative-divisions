@@ -43,5 +43,9 @@
     "lon": "7.349"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/aba-south-ng001002/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

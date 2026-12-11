@@ -43,5 +43,9 @@
     "lon": "6.126"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/isoko-north-ng010009/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

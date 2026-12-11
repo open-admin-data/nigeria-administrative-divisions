@@ -43,5 +43,9 @@
     "lon": "3.825"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/oyo-west-ng031030/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

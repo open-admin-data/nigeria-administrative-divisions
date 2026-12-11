@@ -43,5 +43,9 @@
     "lon": "7.752"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ini-ng003015/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

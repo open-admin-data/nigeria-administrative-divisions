@@ -43,5 +43,9 @@
     "lon": "7.403"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ukwa-east-ng001013/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

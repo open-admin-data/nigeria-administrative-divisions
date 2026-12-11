@@ -43,5 +43,9 @@
     "lon": "4.2"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ogbomosho-south-ng031022/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

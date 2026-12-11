@@ -43,5 +43,9 @@
     "lon": "4.771"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/obokun-ng030024/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

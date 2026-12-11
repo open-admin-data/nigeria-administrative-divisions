@@ -43,5 +43,9 @@
     "lon": "3.417"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kosofe-ng025013/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

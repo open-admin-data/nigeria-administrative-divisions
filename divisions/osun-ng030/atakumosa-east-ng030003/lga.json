@@ -43,5 +43,9 @@
     "lon": "4.752"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/atakumosa-east-ng030003/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

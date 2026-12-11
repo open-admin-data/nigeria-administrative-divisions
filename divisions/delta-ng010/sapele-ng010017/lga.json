@@ -43,5 +43,9 @@
     "lon": "5.659"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/sapele-ng010017/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

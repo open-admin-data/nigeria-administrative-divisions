@@ -43,5 +43,9 @@
     "lon": "9.933"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ibi-ng035006/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

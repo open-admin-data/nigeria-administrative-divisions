@@ -43,5 +43,9 @@
     "lon": "13.141"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/maiha-ng002011/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

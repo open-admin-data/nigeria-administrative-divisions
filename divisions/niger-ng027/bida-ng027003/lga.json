@@ -43,5 +43,9 @@
     "lon": "6.016"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/bida-ng027003/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

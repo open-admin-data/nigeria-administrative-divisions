@@ -43,5 +43,9 @@
     "lon": "10.481"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/guri-ng018010/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

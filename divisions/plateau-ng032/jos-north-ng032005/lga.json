@@ -43,5 +43,9 @@
     "lon": "8.895"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/jos-north-ng032005/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

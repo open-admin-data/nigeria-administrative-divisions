@@ -43,5 +43,9 @@
     "lon": "7.601"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/obot-akara-ng003022/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

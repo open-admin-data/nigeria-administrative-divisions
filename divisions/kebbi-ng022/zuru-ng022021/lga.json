@@ -43,5 +43,9 @@
     "lon": "5.279"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/zuru-ng022021/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

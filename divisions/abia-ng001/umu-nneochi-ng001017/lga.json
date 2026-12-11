@@ -43,5 +43,9 @@
     "lon": "7.405"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/umu-nneochi-ng001017/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

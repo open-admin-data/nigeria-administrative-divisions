@@ -43,5 +43,9 @@
     "lon": "7.303"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/oji-river-ng014014/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

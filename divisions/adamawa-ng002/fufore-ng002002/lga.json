@@ -43,5 +43,9 @@
     "lon": "12.755"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/fufore-ng002002/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

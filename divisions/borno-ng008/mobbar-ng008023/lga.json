@@ -43,5 +43,9 @@
     "lon": "12.627"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/mobbar-ng008023/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

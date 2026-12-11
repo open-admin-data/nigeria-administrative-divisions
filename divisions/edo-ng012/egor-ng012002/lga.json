@@ -43,5 +43,9 @@
     "lon": "5.587"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/egor-ng012002/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "2.858"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/imeko-afon-ng028013/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

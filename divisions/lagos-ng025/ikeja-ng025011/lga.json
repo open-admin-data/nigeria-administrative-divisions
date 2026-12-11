@@ -43,5 +43,9 @@
     "lon": "3.345"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ikeja-ng025011/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

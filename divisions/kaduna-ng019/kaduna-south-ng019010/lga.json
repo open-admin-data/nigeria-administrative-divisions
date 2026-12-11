@@ -43,5 +43,9 @@
     "lon": "7.4"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kaduna-south-ng019010/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

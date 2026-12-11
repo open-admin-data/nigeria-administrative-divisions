@@ -43,5 +43,9 @@
     "lon": "10.702"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kurmi-ng035009/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

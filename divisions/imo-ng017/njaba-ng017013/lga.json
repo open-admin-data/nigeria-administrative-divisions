@@ -43,5 +43,9 @@
     "lon": "7.001"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/njaba-ng017013/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

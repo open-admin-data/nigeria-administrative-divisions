@@ -43,5 +43,9 @@
     "lon": "3.802"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/orelope-ng031027/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "3.856"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ibadan-south-west-ng031010/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

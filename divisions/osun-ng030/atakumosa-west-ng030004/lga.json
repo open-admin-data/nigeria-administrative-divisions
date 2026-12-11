@@ -43,5 +43,9 @@
     "lon": "4.642"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/atakumosa-west-ng030004/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "8.846"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/jos-south-ng032006/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

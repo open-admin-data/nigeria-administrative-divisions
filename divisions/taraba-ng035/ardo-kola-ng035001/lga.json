@@ -43,5 +43,9 @@
     "lon": "11.133"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ardo-kola-ng035001/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }
