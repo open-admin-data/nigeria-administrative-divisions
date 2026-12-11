@@ -43,5 +43,9 @@
     "lon": "5.033"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ekiti-south-west-ng013005/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

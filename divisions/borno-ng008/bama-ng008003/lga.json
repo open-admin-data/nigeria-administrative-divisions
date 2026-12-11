@@ -43,5 +43,9 @@
     "lon": "14.154"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/bama-ng008003/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

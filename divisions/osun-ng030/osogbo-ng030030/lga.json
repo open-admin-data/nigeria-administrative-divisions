@@ -43,5 +43,9 @@
     "lon": "4.569"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/osogbo-ng030030/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

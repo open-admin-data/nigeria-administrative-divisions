@@ -43,5 +43,9 @@
     "lon": "9.576"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/mikang-ng032012/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

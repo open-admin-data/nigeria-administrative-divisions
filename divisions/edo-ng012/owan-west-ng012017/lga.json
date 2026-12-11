@@ -43,5 +43,9 @@
     "lon": "5.887"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/owan-west-ng012017/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "11.701"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/lamurde-ng002009/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

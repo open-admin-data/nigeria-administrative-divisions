@@ -43,5 +43,9 @@
     "lon": "9.525"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kiyawa-ng018019/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

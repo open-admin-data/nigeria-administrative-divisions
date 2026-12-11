@@ -43,5 +43,9 @@
     "lon": "4.57"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ife-east-ng030012/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

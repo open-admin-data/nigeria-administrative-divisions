@@ -43,5 +43,9 @@
     "lon": "7.543"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ika-ng003011/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

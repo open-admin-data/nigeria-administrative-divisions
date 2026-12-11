@@ -43,5 +43,9 @@
     "lon": "4.66"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/gwandu-ng022010/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

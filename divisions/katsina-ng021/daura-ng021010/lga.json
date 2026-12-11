@@ -43,5 +43,9 @@
     "lon": "8.265"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/daura-ng021010/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

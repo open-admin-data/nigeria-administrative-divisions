@@ -43,5 +43,9 @@
     "lon": "5.512"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/tureta-ng034020/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "6.314"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ogbia-ng006005/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

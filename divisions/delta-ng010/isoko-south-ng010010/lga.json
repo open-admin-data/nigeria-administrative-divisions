@@ -43,5 +43,9 @@
     "lon": "6.214"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/isoko-south-ng010010/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

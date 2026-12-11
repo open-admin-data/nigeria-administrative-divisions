@@ -43,5 +43,9 @@
     "lon": "3.938"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/bunza-ng022007/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

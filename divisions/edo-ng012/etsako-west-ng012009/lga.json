@@ -43,5 +43,9 @@
     "lon": "6.302"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/etsako-west-ng012009/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

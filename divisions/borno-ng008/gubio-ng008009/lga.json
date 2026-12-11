@@ -43,5 +43,9 @@
     "lon": "12.76"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/gubio-ng008009/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

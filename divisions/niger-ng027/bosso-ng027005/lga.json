@@ -43,5 +43,9 @@
     "lon": "6.345"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/bosso-ng027005/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

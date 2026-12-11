@@ -43,5 +43,9 @@
     "lon": "3.318"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ifo-ng028007/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

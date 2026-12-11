@@ -43,5 +43,9 @@
     "lon": "12.062"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/demsa-ng002001/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

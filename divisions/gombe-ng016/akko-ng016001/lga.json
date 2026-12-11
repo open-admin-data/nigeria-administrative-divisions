@@ -43,5 +43,9 @@
     "lon": "10.994"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/akko-ng016001/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

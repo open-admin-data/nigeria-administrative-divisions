@@ -43,5 +43,9 @@
     "lon": "10.155"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kanam-ng032007/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

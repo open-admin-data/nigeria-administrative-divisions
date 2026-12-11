@@ -43,5 +43,9 @@
     "lon": "8.127"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/okobo-ng003023/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

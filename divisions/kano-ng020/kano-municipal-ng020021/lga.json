@@ -43,5 +43,9 @@
     "lon": "8.516"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kano-municipal-ng020021/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

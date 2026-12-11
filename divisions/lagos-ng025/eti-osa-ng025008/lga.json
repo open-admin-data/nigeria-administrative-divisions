@@ -43,5 +43,9 @@
     "lon": "3.583"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/eti-osa-ng025008/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "4.497"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/irepodun-ng030020/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

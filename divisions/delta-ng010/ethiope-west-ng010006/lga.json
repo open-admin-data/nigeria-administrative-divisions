@@ -43,5 +43,9 @@
     "lon": "5.776"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ethiope-west-ng010006/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

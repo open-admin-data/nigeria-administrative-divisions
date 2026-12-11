@@ -43,5 +43,9 @@
     "lon": "10.244"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/wase-ng032017/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

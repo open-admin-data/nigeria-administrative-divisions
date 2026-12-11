@@ -43,5 +43,9 @@
     "lon": "3.353"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/mushin-ng025016/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "8.112"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ebonyi-ng011004/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

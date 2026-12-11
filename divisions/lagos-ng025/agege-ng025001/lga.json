@@ -43,5 +43,9 @@
     "lon": "3.315"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/agege-ng025001/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

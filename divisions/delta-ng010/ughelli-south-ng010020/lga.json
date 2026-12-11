@@ -43,5 +43,9 @@
     "lon": "5.968"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ughelli-south-ng010020/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "9.185"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/mangu-ng032011/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

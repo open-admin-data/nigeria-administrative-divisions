@@ -43,5 +43,9 @@
     "lon": "9.258"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/dutse-ng018006/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

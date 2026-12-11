@@ -43,5 +43,9 @@
     "lon": "8.512"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/tudun-wada-ng020041/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

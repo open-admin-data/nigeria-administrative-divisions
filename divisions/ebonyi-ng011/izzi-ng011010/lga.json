@@ -43,5 +43,9 @@
     "lon": "8.275"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/izzi-ng011010/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

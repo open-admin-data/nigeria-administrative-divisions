@@ -43,5 +43,9 @@
     "lon": "8.114"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kiru-ng020024/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "3.801"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/dandi-ng022008/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

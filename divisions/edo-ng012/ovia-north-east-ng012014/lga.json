@@ -43,5 +43,9 @@
     "lon": "5.503"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ovia-north-east-ng012014/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "12.261"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/yola-south-ng002021/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

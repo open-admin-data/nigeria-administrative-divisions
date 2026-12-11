@@ -43,5 +43,9 @@
     "lon": "12.327"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/jada-ng002008/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

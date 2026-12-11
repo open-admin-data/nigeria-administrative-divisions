@@ -43,5 +43,9 @@
     "lon": "4.054"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ona-ara-ng031026/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

@@ -43,5 +43,9 @@
     "lon": "7.45"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/kaduna-north-ng019009/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

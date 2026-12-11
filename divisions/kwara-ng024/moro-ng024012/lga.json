@@ -43,5 +43,9 @@
     "lon": "4.514"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/moro-ng024012/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

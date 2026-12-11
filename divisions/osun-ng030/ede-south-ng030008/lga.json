@@ -43,5 +43,9 @@
     "lon": "4.464"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/ede-south-ng030008/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }

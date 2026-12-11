@@ -43,5 +43,9 @@
     "lon": "7.034"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ng/lgas/orlu-ng017020/",
+    "api": "https://openadmindata.org/api/ng/"
+  }
 }
